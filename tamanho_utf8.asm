@@ -1,3 +1,5 @@
+global tamanho_utf8
+
 tamanho_utf8:
     mov r8, [rsp+8]
 

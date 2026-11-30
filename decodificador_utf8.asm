@@ -1,4 +1,10 @@
-decodifica_utf8:
+extern le_byte_arquivo
+
+global decodificador_utf8
+
+section .text
+
+decodificador_utf8:
     push rbx
     push r12
     push r13
@@ -43,13 +49,13 @@ decodifica_utf8:
     cmp r12, 0
     je .fim
 
-    push r14
     push r13
+    push r14
     call le_byte_arquivo
     add rsp, 16
 
     mov rax, 0              
-    mov al, [r14]           ;pega o byte novo
+    mov al, [r13]           ;pega o byte novo
     and al, 00111111b       ;remove o 10 da frente
     shl rbx, 6              ;empurra pra esquerda
     or rbx, rax             ;junta os bits novos
