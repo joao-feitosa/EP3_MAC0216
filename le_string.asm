@@ -1,3 +1,7 @@
+global le_string
+
+section .text
+
 le_string:
     mov r8, [rsp+8]        ;endereco do buffer
     mov r9, [rsp+16]       ;tamanho maximo

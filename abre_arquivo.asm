@@ -1,3 +1,7 @@
+global abre_arquivo
+
+section .text
+
 abre_arquivo:
     mov r8, [rsp+8]        ;endereco do nome do arquivo
     mov r9, [rsp+16]       ;modo de abertura

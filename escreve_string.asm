@@ -1,3 +1,7 @@
+global escreve_string
+
+section .text
+
 escreve_string:
     mov r8, [rsp+8]        ;endereco da string
     mov r9, 0              ;tamanho da string

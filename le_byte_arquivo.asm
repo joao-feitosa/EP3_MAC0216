@@ -1,3 +1,7 @@
+global le_byte_arquivo
+
+section .text
+
 le_byte_arquivo:
     mov r8, [rsp+8]        ;descritor do arquivo
     mov r9, [rsp+16]       ;endereco para guardar o byte

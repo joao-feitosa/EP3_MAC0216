@@ -1,3 +1,7 @@
+global fecha_arquivo
+
+section .text
+
 fecha_arquivo:
     mov r8, [rsp+8]   ;descritor de arquivo
 
