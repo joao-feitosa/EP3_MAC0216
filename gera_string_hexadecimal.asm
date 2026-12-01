@@ -1,4 +1,9 @@
+global gera_string_hexadecimal
+
+section .text
+
 gera_string_hexadecimal:
+
     mov r8, [rsp+8]        ;valor do code point
     mov r9, [rsp+16]       ;endereco do buffer
 
